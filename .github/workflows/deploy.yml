@@ -36,3 +36,4 @@ jobs:
         with:
           branch: gh-pages
           folder: site
+本页面用于验证 GitHub Actions 自动部署。
